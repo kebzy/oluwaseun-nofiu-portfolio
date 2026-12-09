@@ -1,14 +1,14 @@
 import { useState } from 'react'
-import { motion } from 'framer-motion'
+import { motion, type Variants } from 'framer-motion'
 import {
   ArrowDown, ArrowRight, ArrowUpRight, BriefcaseBusiness, Code2, Github,
   Linkedin, Mail, Menu, X, Sparkles, Terminal, Layers3, Globe2, MapPin
 } from 'lucide-react'
 import { projects, skills } from './data'
 
-const fadeUp = {
+const fadeUp: Variants = {
   hidden: { opacity: 0, y: 24 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.65, ease: 'easeOut' } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.65 } },
 }
 
 function App() {
