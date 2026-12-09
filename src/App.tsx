@@ -33,9 +33,9 @@ function App() {
         <section className="hero section-wrap" id="home">
           <div className="hero-copy">
             <motion.div initial="hidden" animate="visible" variants={fadeUp} className="eyebrow"><span className="status-dot" /> AVAILABLE FOR SELECT OPPORTUNITIES</motion.div>
-            <motion.h1 initial="hidden" animate="visible" variants={{...fadeUp, visible:{...fadeUp.visible, transition:{...fadeUp.visible.transition, delay:.08}}}}>I build digital<br /><span className="gradient-text">experiences</span> that<br />move businesses forward.</motion.h1>
-            <motion.p className="hero-lede" initial="hidden" animate="visible" variants={{...fadeUp, visible:{...fadeUp.visible, transition:{...fadeUp.visible.transition, delay:.16}}}}>I'm Oluwaseun Nofiu — a full-stack software engineer and technology entrepreneur turning complex ideas into useful products, thoughtful systems and meaningful digital experiences.</motion.p>
-            <motion.div className="hero-actions" initial="hidden" animate="visible" variants={{...fadeUp, visible:{...fadeUp.visible, transition:{...fadeUp.visible.transition, delay:.24}}}}>
+            <motion.h1 initial="hidden" animate="visible" variants={{hidden:{opacity:0,y:24}, visible:{opacity:1,y:0,transition:{duration:.65,delay:.08}}}}>I build digital<br /><span className="gradient-text">experiences</span> that<br />move businesses forward.</motion.h1>
+            <motion.p className="hero-lede" initial="hidden" animate="visible" variants={{hidden:{opacity:0,y:24}, visible:{opacity:1,y:0,transition:{duration:.65,delay:.16}}}}>I'm Oluwaseun Nofiu — a full-stack software engineer and technology entrepreneur turning complex ideas into useful products, thoughtful systems and meaningful digital experiences.</motion.p>
+            <motion.div className="hero-actions" initial="hidden" animate="visible" variants={{hidden:{opacity:0,y:24}, visible:{opacity:1,y:0,transition:{duration:.65,delay:.24}}}}>
               <a className="button button-primary" href="#work">Explore my work <ArrowUpRight size={17} /></a>
               <a className="button button-quiet" href="#contact">Get in touch <ArrowRight size={16} /></a>
             </motion.div>
