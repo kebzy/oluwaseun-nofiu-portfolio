@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { ArrowDown, ArrowUpRight, Code2, Github, Linkedin, Mail, Menu, Moon, Sun, X } from 'lucide-react'
 import { projects, skills } from './data'
 
@@ -7,6 +7,23 @@ function App() {
   const [light, setLight] = useState(false)
   const nav = [['About', '#about'], ['Experience', '#experience'], ['Projects', '#work'], ['Skills', '#skills'], ['Contact', '#contact']]
   const closeMenu = () => setMenuOpen(false)
+
+  useEffect(() => {
+    const targets = document.querySelectorAll('.hero-portrait, .hero-copy > *, .section-heading, .about-copy > *, .about-note, .experience-item, .project-card, .skill-group, .contact-section > *')
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible')
+          observer.unobserve(entry.target)
+        }
+      })
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' })
+    targets.forEach((target) => {
+      target.classList.add('reveal')
+      observer.observe(target)
+    })
+    return () => observer.disconnect()
+  }, [])
 
   return (
     <div className={light ? 'site-shell light-theme' : 'site-shell'}>
