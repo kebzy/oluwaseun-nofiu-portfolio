@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import {
   ArrowDown, ArrowRight, ArrowUpRight, BriefcaseBusiness, Code2, Github,
   Linkedin, Mail, Menu, X, Sparkles, Terminal, Layers3, Globe2, Send,
-  CheckCircle2, Download, MapPin
+  MapPin
 } from 'lucide-react'
 import { projects, skills } from './data'
 
@@ -68,6 +68,7 @@ function App() {
             <div className="about-body"><p>I work at the intersection of software engineering, business and digital strategy. My focus is building reliable web applications and digital products that make work simpler, help businesses connect with people and create room for growth.</p><p>As Co-founder of <strong>Dast Hub</strong>, I bring ideas to life through technology and creative problem-solving — from shaping product direction to engineering the systems behind the experience.</p><a className="text-link" href="#experience">More about my journey <ArrowUpRight size={16}/></a></div>
           </div>
           <div className="values-row"><div><span>01</span><b>Think in systems</b><p>Build foundations that can grow.</p></div><div><span>02</span><b>Stay curious</b><p>Keep learning, testing and improving.</p></div><div><span>03</span><b>Make it useful</b><p>Put people and outcomes first.</p></div></div>
+          <div className="workspace-photo"><img src="/images/oluwaseun-workspace.jpg" alt="Oluwaseun Nofiu working at his desk in the Dast Hub office" /><div><span>IN THE WORKSPACE</span><strong>Ideas become products through focused work.</strong></div></div>
         </section>
 
         <section className="section experience-section" id="experience"><div className="section-wrap">
