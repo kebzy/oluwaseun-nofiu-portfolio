@@ -17,3 +17,17 @@
 @media(max-width:760px){.section-wrap,.header{width:calc(100% - 40px)}.header{height:70px}.nav{display:none;position:absolute;top:69px;left:-20px;right:-20px;padding:12px 20px 20px;background:#120d19;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-open{display:flex}.nav a{padding:14px 0;border-bottom:1px solid var(--line)}.menu-toggle{display:grid}.hero{min-height:unset;padding-top:48px;padding-bottom:68px}.hero-portrait{width:260px;height:250px;margin-bottom:27px}.portrait-ring{inset:0 22px}.portrait-placeholder strong{font-size:65px}.hero h1{font-size:clamp(36px,10vw,48px);letter-spacing:-2px}.role-line{font-size:15px}.role-line strong{font-size:18px}.hero-description{font-size:13px;line-height:1.85;max-width:520px}.hero-actions{gap:10px}.button{min-width:132px;min-height:51px;padding:12px 17px}.section{padding-top:75px;padding-bottom:75px}.section-heading{margin-bottom:30px}.section-heading h2{font-size:36px}.section-heading>p{font-size:12px}.about-grid{grid-template-columns:1fr;gap:20px}.about-copy p{font-size:13px}.about-note{padding:23px}.about-note strong{font-size:20px}.experience-item{grid-template-columns:1fr auto;gap:8px 15px;padding:23px 0}.experience-item>div{grid-column:1/-1;grid-row:2}.experience-kind{grid-column:2;grid-row:1}.experience-item h3{font-size:16px}.experience-item p{font-size:12px}.project-list{grid-template-columns:1fr}.project-visual{height:160px}.project-detail{padding:18px}.skills-grid{grid-template-columns:1fr}.skill-group{padding:20px}.footer>div{padding:20px 0;flex-wrap:wrap}.footer>div>span{order:3;width:100%}.light-theme .nav{background:#f4eff9}}
 @media(max-width:380px){.hero-portrait{width:235px;height:225px}.tech-tag{font-size:9px;padding:7px 10px}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions .button{width:100%}.section-heading h2{font-size:32px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* Motion: restrained entrance reveals and gentle ambient movement */
+.reveal{opacity:0;transform:translate3d(0,24px,0);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.is-visible{opacity:1;transform:translate3d(0,0,0)}
+.hero-portrait{animation:portrait-arrive .9s cubic-bezier(.2,.7,.2,1) both}
+.portrait-ring{animation:ring-breathe 6s ease-in-out 1s infinite alternate}
+.tech-tag{animation:tag-drift 5s ease-in-out infinite alternate}
+.tag-ts{animation-delay:.7s}.tag-node{animation-delay:1.2s}.tag-mongo{animation-delay:1.8s}
+.hero-copy .hello{transition-delay:.05s}.hero-copy h1{transition-delay:.12s}.hero-copy .role-line{transition-delay:.19s}.hero-copy .hero-description{transition-delay:.26s}.hero-copy .hero-actions{transition-delay:.33s}.hero-copy .socials{transition-delay:.4s}
+.project-card,.skill-group,.socials a,.button{will-change:transform}
+@keyframes portrait-arrive{from{opacity:0;transform:translateY(22px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes ring-breathe{from{box-shadow:0 0 35px rgba(147,78,255,.16)}to{box-shadow:0 0 65px rgba(147,78,255,.32)}}
+@keyframes tag-drift{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.reveal,.hero-portrait,.portrait-ring,.tech-tag{animation:none!important;transition:none!important;opacity:1!important;transform:none!important}}
