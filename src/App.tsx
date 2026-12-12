@@ -41,7 +41,7 @@ function App() {
       <main>
         <section className="hero section-wrap" id="home">
           <div className="hero-portrait">
-            <div className="portrait-ring"><div className="portrait-placeholder"><strong>ON</strong><span>OLUWASEUN NOFIU</span></div></div>
+            <div className="portrait-ring"><img className="portrait-photo" src="/images/oluwaseun-profile.jpg" alt="Oluwaseun Nofiu" /></div>
             <span className="tech-tag tag-react">React</span><span className="tech-tag tag-ts">TypeScript</span><span className="tech-tag tag-node">Node.js</span><span className="tech-tag tag-mongo">MongoDB</span>
           </div>
           <div className="hero-copy">
