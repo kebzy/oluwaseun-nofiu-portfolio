@@ -50,7 +50,7 @@ function App() {
             <p className="role-line">I'm a <strong>Full-Stack Software Engineer</strong></p>
             <p className="hero-description">I build useful digital products and business platforms — combining thoughtful engineering, product thinking and digital strategy to turn ideas into working experiences.</p>
             <div className="hero-actions"><a className="button button-primary" href="#work">View My Work <ArrowUpRight size={16}/></a><a className="button button-outline" href="#contact">Contact Me</a></div>
-            <div className="socials"><a href="https://www.linkedin.com/in/oluwaseun-nofiu/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin/></a><a href="https://github.com/kebzy" target="_blank" rel="noreferrer" aria-label="GitHub"><Github/></a><a href="https://dasthub.com" target="_blank" rel="noreferrer" aria-label="Dast Hub"><Code2/></a><a href="mailto:hello@dasthub.com" aria-label="Email"><Mail/></a></div>
+            <div className="socials"><a href="https://www.linkedin.com/in/oluwaseun-nofiu/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin/></a><a href="https://github.com/kebzy" target="_blank" rel="noreferrer" aria-label="GitHub"><Github/></a><a href="https://dasthub.com" target="_blank" rel="noreferrer" aria-label="Dast Hub"><Code2/></a><a href="mailto:info@dasthub.com" aria-label="Email"><Mail/></a></div>
           </div>
           <a className="scroll-cue" href="#about" aria-label="Scroll to About"><ArrowDown size={18}/></a>
         </section>
@@ -66,7 +66,7 @@ function App() {
 
         <section className="section skills-section" id="skills"><div className="section-wrap"><div className="section-heading"><span>04 / TOOLKIT</span><h2>My <em>toolkit</em></h2><p>Technologies and disciplines I use to solve problems.</p></div><div className="skills-grid">{skills.map(group=><div className="skill-group" key={group.category}><h3>{group.category}</h3><div>{group.items.map(item=><span key={item}>{item}</span>)}</div></div>)}</div></div></section>
 
-        <section className="section section-wrap contact-section" id="contact"><div className="section-heading"><span>05 / CONTACT</span><h2>Let's build something <em>useful.</em></h2><p>Have a project, opportunity or idea worth exploring? I'd be glad to hear from you.</p></div><a className="button button-primary" href="mailto:hello@dasthub.com?subject=Let's%20connect">Start a Conversation <ArrowUpRight size={17}/></a><div className="contact-email"><Mail size={16}/> hello@dasthub.com</div></section>
+        <section className="section section-wrap contact-section" id="contact"><div className="section-heading"><span>05 / CONTACT</span><h2>Let's build something <em>useful.</em></h2><p>Have a project, opportunity or idea worth exploring? I'd be glad to hear from you.</p></div><a className="button button-primary" href="mailto:info@dasthub.com?subject=Let's%20connect">Start a Conversation <ArrowUpRight size={17}/></a><div className="contact-email"><Mail size={16}/> info@dasthub.com</div></section>
       </main>
       <footer className="footer"><div className="section-wrap"><a className="brand" href="#home">&lt;<span>ON</span> /&gt;</a><span>© {new Date().getFullYear()} Oluwaseun Nofiu. Built with purpose.</span><div><a href="https://github.com/kebzy" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/oluwaseun-nofiu/" target="_blank" rel="noreferrer">LinkedIn</a></div></div></footer>
     </div>
